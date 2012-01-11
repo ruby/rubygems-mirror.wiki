@@ -17,7 +17,7 @@ Discussing ideas, implementations, and more for fixing the mirroring pain we hav
 
 # Ways to fix it
 
-* Simply pointing all downloads at a CloudFront distribution, like cloudfront.rubygems.org, which has the original rubygems.org server set as its custom origin. This way, CloudFront essentially acts as a super-fast cache, and it obviates the need for mirror-picking. The only downside is cost ([~$.12/GB](http://aws.amazon.com/cloudfront/pricing/)). How much traffic is RubyGems serving each month at the moment?
+* Simply pointing all downloads at a CloudFront distribution, like cloudfront.rubygems.org, which has the original rubygems.org server set as its custom origin. This way, CloudFront essentially acts as a super-fast cache, and it obviates the need for mirror-picking. The only downside is cost ([~$.15/GB](http://aws.amazon.com/cloudfront/pricing/)). How much traffic is RubyGems serving each month at the moment?
 
 # Other things that have been tried
 
