@@ -1,4 +1,4 @@
-Please add here own mirrors:
+Please add here known mirrors:
 
 **USA:**
 * ...
