@@ -10,7 +10,7 @@ Discussing ideas, implementations, and more for fixing the mirroring pain we hav
 
 # Problems
 
-1. There's a *lot* of little files (over 200,000 gems and gemspecs)
+1. There's a *lot* of little files (over 790,000 gems and gemspecs)
 2. Gemcutter has spoiled us, we want our gems to be quickly pushed and installed. Waiting hours/days for gems to sync to mirrors is not acceptable.
 3. Pull/round robin mirroring has failed us before (RubyForge used to work this way)
 4. "Picking" a mirror sucks and this should be done for you. (Use a sane default, maybe opt for geoip)
