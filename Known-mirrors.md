@@ -1,9 +1,9 @@
 Please add here known mirrors:
 
-**USA:**
-* ...
-* ...
-
 **Russia:**
+* http://mirror.mephi.ru/rubygems/
+
+
+**USA:**
 * ...
 * ...
